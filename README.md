@@ -4,6 +4,7 @@ Perkenalkan nama saya **Ignasius Rabi Blolong**.<br>
 Saya seorang **Junior Data Scientist**.<br>
 Saya Sedang menempuh pendidikan sarjana di [Institut Teknologi Sains Bandung](https//itsb.ac.id).<br> 
 dengan program studi yang saya ambil **Sains Data**
+
 Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in/ignasius-rabi-blolong-05269238a)ku ya.
 
 <!--
